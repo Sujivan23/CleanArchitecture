@@ -1,0 +1,15 @@
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\bin\Debug\net10.0\BikeServicePOS.Application.deps.json
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\bin\Debug\net10.0\BikeServicePOS.Application.dll
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\bin\Debug\net10.0\BikeServicePOS.Application.pdb
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\bin\Debug\net10.0\BikeServicePOS.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\bin\Debug\net10.0\BikeServicePOS.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServicePOS.Application.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServicePOS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServicePOS.Application.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServicePOS.Application.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServicePOS.Application.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServ.CC15A8CB.Up2Date
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServicePOS.Application.dll
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\refint\BikeServicePOS.Application.dll
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\BikeServicePOS.Application.pdb
+C:\Users\DELL\OneDrive\Desktop\BikeServicePOS\BikeServicePOS.Application\obj\Debug\net10.0\ref\BikeServicePOS.Application.dll

@@ -1,0 +1,18 @@
+@BikeServicePOS.API_HostAddress = http://localhost:5238
+
+GET {{BikeServicePOS.API_HostAddress}}/api/customers
+Accept: application/json
+
+###
+
+POST {{BikeServicePOS.API_HostAddress}}/api/customers
+Content-Type: application/json
+
+{
+  "name": "Test Customer",
+  "email": "customer@example.com",
+  "phoneNumber": "+94771234567",
+  "address": "Colombo"
+}
+
+###

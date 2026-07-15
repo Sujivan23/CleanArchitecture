@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BikeServicePOS.API/BikeServicePOS.API.csproj" />
+  <Project Path="BikeServicePOS.Application/BikeServicePOS.Application.csproj" Id="a8106d98-c49f-47cf-a45e-2ccc684dd696" />
+  <Project Path="BikeServicePOS.Domain/BikeServicePOS.Domain.csproj" />
+  <Project Path="BikeServicePOS.Infrastructure/BikeServicePOS.Infrastructure.csproj" Id="3ba5206c-19bd-4c00-8861-5bcd39486380" />
+  <Project Path="BikeServicePOS.Persistence/BikeServicePOS.Persistence.csproj" Id="eba6211c-b872-4b0b-9a7f-86149dea6e2c" />
+</Solution>
